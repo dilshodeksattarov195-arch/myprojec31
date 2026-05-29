@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessionsender",
+        "uuid": 304637,
+        "checksum": "mkbvh"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
